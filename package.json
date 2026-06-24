@@ -1,0 +1,46 @@
+{
+  "name": "api-capture-doc",
+  "version": "1.0.0",
+  "description": "Intercept all HTTP(S) API calls in a Node.js app, log them, and auto-generate OpenAPI documentation with a live Swagger UI",
+  "type": "module",
+  "main": "./dist/index.cjs",
+  "module": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js",
+      "require": "./dist/index.cjs"
+    }
+  },
+  "files": ["dist"],
+  "scripts": {
+    "build": "tsup",
+    "dev": "tsup --watch",
+    "example": "tsx example/example.ts",
+    "typecheck": "tsc --noEmit",
+    "prepublishOnly": "npm run build"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/YOUR_USER/api-capture-doc.git"
+  },
+  "bugs": {
+    "url": "https://github.com/YOUR_USER/api-capture-doc/issues"
+  },
+  "homepage": "https://github.com/YOUR_USER/api-capture-doc#readme",
+  "keywords": ["api", "intercept", "capture", "http", "monitor", "swagger", "openapi", "documentation", "trace"],
+  "license": "MIT",
+  "dependencies": {
+    "express": "^4.21.2",
+    "swagger-ui-express": "^5.0.1"
+  },
+  "devDependencies": {
+    "@types/express": "^5.0.1",
+    "@types/node": "^22.14.1",
+    "@types/swagger-ui-express": "^4.1.8",
+    "tsup": "^8.4.0",
+    "tsx": "^4.19.4",
+    "typescript": "^5.8.3"
+  }
+}
