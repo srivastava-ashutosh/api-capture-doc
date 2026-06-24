@@ -23,12 +23,12 @@
   },
   "repository": {
     "type": "git",
-    "url": "https://github.com/YOUR_USER/api-capture-doc.git"
+    "url": "https://github.com/srivastava-ashutosh/api-capture-doc.git"
   },
   "bugs": {
-    "url": "https://github.com/YOUR_USER/api-capture-doc/issues"
+    "url": "https://github.com/srivastava-ashutosh/api-capture-doc/issues"
   },
-  "homepage": "https://github.com/YOUR_USER/api-capture-doc#readme",
+  "homepage": "https://github.com/srivastava-ashutosh/api-capture-doc#readme",
   "keywords": ["api", "intercept", "capture", "http", "monitor", "swagger", "openapi", "documentation", "trace"],
   "license": "MIT",
   "dependencies": {
